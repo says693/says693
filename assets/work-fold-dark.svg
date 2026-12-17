@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="432" height="108" viewBox="0 0 432 108" role="img" aria-label="折页 FOLD (says693/tack) - 连接自己的 AI，依可信资料生成离线本地课程">
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="108" viewBox="0 0 432 108" role="img" aria-label="折页 FOLD (says693/FOLD) - 连接自己的 AI，依可信资料生成离线本地课程">
   <style>
     .serif { font-family: 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', 'STSong', 'SimSun', Georgia, serif; }
     .mono  { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
@@ -22,7 +22,7 @@
   </g>
   <!-- Title & repo slug -->
   <text x="64" y="35.5" class="serif" font-size="16" font-weight="600" fill="#E6EEEC" letter-spacing="0.8">折页 FOLD</text>
-  <text x="64" y="52.5" class="mono" font-size="10.6" fill="#7E9A94">says693/tack</text>
+  <text x="64" y="52.5" class="mono" font-size="10.6" fill="#7E9A94">says693/FOLD</text>
 
   <!-- Subtle traditional-color language tag -->
   <rect x="317.0" y="21.5" width="95.0" height="20" rx="10" fill="#19222C" stroke="#69AEA2" stroke-opacity="0.14" stroke-width="0.75"/>

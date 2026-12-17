@@ -8,11 +8,11 @@ from pathlib import Path
 
 WORKS = [
     {
-        "id": "tack",
+        "id": "fold",
         "seal": "折",
         "seal_style": "cinnabar",
         "title": "折页 FOLD",
-        "repo": "says693/tack",
+        "repo": "says693/FOLD",
         "lang": "TypeScript",
         "lang_color_l": "#1E4D45",
         "lang_color_d": "#69AEA2",
@@ -38,18 +38,18 @@ WORKS = [
         "lang": "JavaScript",
         "lang_color_l": "#B08223",
         "lang_color_d": "#DFB553",
-        "desc": "DSH 输入区 Prompt 改写与多候选流式推演",
+        "desc": "DSH 输入区提示词流式改写与多轮版本推演",
     },
     {
         "id": "tern",
         "seal": "译",
         "seal_style": "teal",
-        "title": "译事",
+        "title": "译事 · 已归档",
         "repo": "says693/tern-omp-zh",
         "lang": "JavaScript",
         "lang_color_l": "#B08223",
         "lang_color_d": "#DFB553",
-        "desc": "Tern / omp 简体中文汉化包与自动维护 CLI",
+        "desc": "Tern / omp 汉化包与 CLI（已归档 · Tern 已内置中文）",
     },
     {
         "id": "tui",
